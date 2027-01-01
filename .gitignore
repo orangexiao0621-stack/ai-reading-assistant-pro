@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+data/samples/**/*.pdf
+data/samples/**/*.pptx
+data/samples/**/*.docx
+data/uploads/
+data/*.db
+data/*.sqlite
+data/vector_index/

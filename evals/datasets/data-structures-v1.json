@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ds-01",
+    "question": "栈的基本特点是什么？",
+    "category": "精简解释",
+    "expected_filenames": [
+      "数据结构知识点.pdf"
+    ],
+    "expected_keywords": [
+      "栈"
+    ],
+    "should_answer": true
+  },
+  {
+    "id": "ds-02",
+    "question": "队列遵循什么进出顺序？",
+    "category": "精简解释",
+    "expected_filenames": [
+      "数据结构知识点.pdf"
+    ],
+    "expected_keywords": [
+      "队列"
+    ],
+    "should_answer": true
+  },
+  {
+    "id": "ds-03",
+    "question": "时间复杂度是什么？",
+    "category": "精简解释",
+    "expected_filenames": [
+      "数据结构知识点.pdf"
+    ],
+    "expected_keywords": [
+      "时间复杂度"
+    ],
+    "should_answer": true
+  },
+  {
+    "id": "ds-04",
+    "question": "二叉树的前序遍历顺序是什么？",
+    "category": "精简解释",
+    "expected_filenames": [
+      "数据结构知识点.pdf"
+    ],
+    "expected_keywords": [
+      "前序遍历"
+    ],
+    "should_answer": true
+  },
+  {
+    "id": "ds-05",
+    "question": "时间和空间复杂度总考频是多少？",
+    "category": "考频结合",
+    "expected_filenames": [
+      "数据结构（考频-考点分布）.pdf"
+    ],
+    "expected_keywords": [
+      "时间/空间复杂度"
+    ],
+    "should_answer": true
+  },
+  {
+    "id": "ds-06",
+    "question": "二叉树的遍历总考频是多少？",
+    "category": "考频结合",
+    "expected_filenames": [
+      "数据结构（考频-考点分布）.pdf"
+    ],
+    "expected_keywords": [
+      "二叉树的遍历"
+    ],
+    "should_answer": true
+  },
+  {
+    "id": "ds-07",
+    "question": "哈夫曼树与哈夫曼编码考了多少次？",
+    "category": "考频结合",
+    "expected_filenames": [
+      "数据结构（考频-考点分布）.pdf"
+    ],
+    "expected_keywords": [
+      "哈夫曼树与哈夫曼编码"
+    ],
+    "should_answer": true
+  },
+  {
+    "id": "ds-08",
+    "question": "拓扑排序的总考频是多少？",
+    "category": "考频结合",
+    "expected_filenames": [
+      "数据结构（考频-考点分布）.pdf"
+    ],
+    "expected_keywords": [
+      "拓扑排序"
+    ],
+    "should_answer": true
+  },
+  {
+    "id": "ds-09",
+    "question": "顺序表和链表的存储方式有什么区别？",
+    "category": "易混淆对比",
+    "expected_filenames": [
+      "数据结构知识点.pdf"
+    ],
+    "expected_keywords": [
+      "顺序",
+      "链表"
+    ],
+    "should_answer": true
+  },
+  {
+    "id": "ds-10",
+    "question": "栈和队列有什么区别？",
+    "category": "易混淆对比",
+    "expected_filenames": [
+      "数据结构知识点.pdf"
+    ],
+    "expected_keywords": [
+      "栈",
+      "队列"
+    ],
+    "should_answer": true
+  },
+  {
+    "id": "ds-11",
+    "question": "二叉排序树与平衡二叉树有什么区别？",
+    "category": "易混淆对比",
+    "expected_filenames": [
+      "数据结构知识点.pdf"
+    ],
+    "expected_keywords": [
+      "二叉排序树",
+      "平衡"
+    ],
+    "should_answer": true
+  },
+  {
+    "id": "ds-12",
+    "question": "深度优先遍历和广度优先遍历有什么区别？",
+    "category": "易混淆对比",
+    "expected_filenames": [
+      "数据结构知识点.pdf"
+    ],
+    "expected_keywords": [
+      "深度优先",
+      "广度优先"
+    ],
+    "should_answer": true
+  },
+  {
+    "id": "ds-13",
+    "question": "逻辑结构表中树形结构对应什么关系？",
+    "category": "表格问题",
+    "expected_filenames": [
+      "数据结构知识点.pdf"
+    ],
+    "expected_keywords": [
+      "树形结构"
+    ],
+    "should_answer": true
+  },
+  {
+    "id": "ds-14",
+    "question": "考频表中线性表的链式表示总考频是多少？",
+    "category": "表格问题",
+    "expected_filenames": [
+      "数据结构（考频-考点分布）.pdf"
+    ],
+    "expected_keywords": [
+      "线性表的链式表示"
+    ],
+    "should_answer": true
+  },
+  {
+    "id": "ds-15",
+    "question": "考频表中图的基本概念选择题考频是多少？",
+    "category": "表格问题",
+    "expected_filenames": [
+      "数据结构（考频-考点分布）.pdf"
+    ],
+    "expected_keywords": [
+      "图的基本概念"
+    ],
+    "should_answer": true
+  },
+  {
+    "id": "ds-16",
+    "question": "考频表中散列表的总考频是多少？",
+    "category": "表格问题",
+    "expected_filenames": [
+      "数据结构（考频-考点分布）.pdf"
+    ],
+    "expected_keywords": [
+      "散列表"
+    ],
+    "should_answer": true
+  },
+  {
+    "id": "ds-17",
+    "question": "本课程明年的具体考试日期是哪一天？",
+    "category": "无答案",
+    "expected_filenames": [],
+    "expected_keywords": [],
+    "should_answer": false
+  },
+  {
+    "id": "ds-18",
+    "question": "这份资料的作者明天几点开会？",
+    "category": "无答案",
+    "expected_filenames": [],
+    "expected_keywords": [],
+    "should_answer": false
+  },
+  {
+    "id": "ds-19",
+    "question": "本校数据结构课程明年的学费是多少？",
+    "category": "无答案",
+    "expected_filenames": [],
+    "expected_keywords": [],
+    "should_answer": false
+  }
+]
