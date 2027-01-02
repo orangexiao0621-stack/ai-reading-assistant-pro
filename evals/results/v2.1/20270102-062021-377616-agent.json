@@ -1,0 +1,37 @@
+{
+  "mode": "agent",
+  "rerank": false,
+  "summary": {
+    "total": 1,
+    "retrieval_hit_rate": 0.0,
+    "citation_correct_rate": 0.0,
+    "no_answer_correct_rate": null,
+    "average_latency_ms": 771.9575999981316,
+    "average_tool_call_count": 0.0,
+    "average_retry_count": 0.0
+  },
+  "results": [
+    {
+      "id": "ds-01",
+      "question": "栈的基本特点是什么？",
+      "category": "精简解释",
+      "error": "ValueError",
+      "retrieval_hit": false,
+      "citation_correct": false,
+      "no_answer_correct": null,
+      "actual_cited_files": [],
+      "latency_ms": 771.9575999981316,
+      "faithful": null,
+      "tool_call_count": 0,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 0.0,
+        "retrieval": 278.828300000896,
+        "generation": 458.22940000289236,
+        "verification": 0.0,
+        "rewrite": 0.0,
+        "generation_retry": 0.0
+      }
+    }
+  ]
+}

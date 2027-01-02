@@ -77,11 +77,41 @@ class QaTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "问答"):
                 self.ask()
 
+    def test_generation_json_retry(self):
+        self.add_document("d", MaterialRole.NOTES)
+        good = dict(self.chat.response, cited_evidence=["E1"])
+        with patch.object(self.chat, "chat", side_effect=["{", json.dumps(good)]) as chat:
+            result = self.ask()
+        self.assertEqual(result.answer.concise_explanation, "核心")
+        self.assertEqual(chat.call_count, 2)
+        self.assertIn("校验失败", chat.call_args.args[0])
+        prompt = chat.call_args_list[0].args[0]
+        for rule in ("直接支持", "考频数字只引用考频表", "不要引用仅沾边"):
+            self.assertIn(rule, prompt)
+        with patch.object(self.chat, "chat", side_effect=["{", "{}"]) as chat:
+            with self.assertRaisesRegex(ValueError, "重试后仍失败"):
+                self.ask()
+        self.assertEqual(chat.call_count, 2)
+
     def test_missing_key(self):
         with patch.dict("os.environ", {}, clear=True), patch("src.qa_service.OpenAI") as client:
             with self.assertRaisesRegex(ValueError, "缺少 API Key"):
                 QwenChatProvider()
             client.assert_not_called()
+
+    def test_answer_scope_preserves_complex_requests_and_the_evidence(self):
+        from src.qa_service import build_answer_prompt
+
+        sources = [{"id": "E1", "file": "课程考频表", "text": "归并排序 6 次"}]
+        lookup = build_answer_prompt("归并排序的总考频是多少？", sources)
+        self.assertIn("核对表头和同一行", lookup)
+        self.assertIn("详细字段可为空字符串", lookup)
+        complex_prompt = build_answer_prompt("请解释归并排序，并说明它的考频是多少", sources)
+        self.assertIn("按用户要求展开", complex_prompt)
+        for prompt in (lookup, complex_prompt):
+            self.assertIn("部分有据", prompt)
+            self.assertIn("资料冲突", prompt)
+            self.assertEqual(json.loads(prompt.splitlines()[-1])["evidence"], sources)
 
     def test_optional_rerank(self):
         self.add_document("a", MaterialRole.NOTES)

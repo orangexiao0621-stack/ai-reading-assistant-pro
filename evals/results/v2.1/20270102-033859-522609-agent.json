@@ -1,0 +1,353 @@
+{
+  "mode": "agent",
+  "rerank": false,
+  "summary": {
+    "total": 19,
+    "retrieval_hit_rate": 0.9375,
+    "citation_correct_rate": 0.6875,
+    "no_answer_correct_rate": 1.0,
+    "average_latency_ms": 83460.32349473708,
+    "average_tool_call_count": 1.631578947368421,
+    "average_retry_count": 0.0
+  },
+  "results": [
+    {
+      "id": "ds-01",
+      "question": "栈的基本特点是什么？",
+      "category": "精简解释",
+      "retrieval_hit": true,
+      "citation_correct": false,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构（考频-考点分布）.pdf"
+      ],
+      "latency_ms": 44176.19509999895,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-02",
+      "question": "队列遵循什么进出顺序？",
+      "category": "精简解释",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 63297.063800000615,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-03",
+      "question": "时间复杂度是什么？",
+      "category": "精简解释",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 79423.14299999998,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-04",
+      "question": "二叉树的前序遍历顺序是什么？",
+      "category": "精简解释",
+      "retrieval_hit": false,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 39605.81340000135,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-05",
+      "question": "时间和空间复杂度总考频是多少？",
+      "category": "考频结合",
+      "retrieval_hit": true,
+      "citation_correct": false,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构（考频-考点分布）.pdf",
+        "数据结构（考频-考点分布）.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 93987.97969999941,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-06",
+      "question": "二叉树的遍历总考频是多少？",
+      "category": "考频结合",
+      "retrieval_hit": true,
+      "citation_correct": false,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构（考频-考点分布）.pdf",
+        "数据结构（考频-考点分布）.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 66372.6700999996,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-07",
+      "question": "哈夫曼树与哈夫曼编码考了多少次？",
+      "category": "考频结合",
+      "retrieval_hit": true,
+      "citation_correct": false,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf",
+        "数据结构（考频-考点分布）.pdf",
+        "数据结构（考频-考点分布）.pdf"
+      ],
+      "latency_ms": 59133.09470000058,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-08",
+      "question": "拓扑排序的总考频是多少？",
+      "category": "考频结合",
+      "retrieval_hit": true,
+      "citation_correct": false,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构（考频-考点分布）.pdf",
+        "数据结构知识点.pdf",
+        "数据结构（考频-考点分布）.pdf",
+        "数据结构（考频-考点分布）.pdf"
+      ],
+      "latency_ms": 71668.65690000122,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-09",
+      "question": "顺序表和链表的存储方式有什么区别？",
+      "category": "易混淆对比",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 67145.02859999993,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-10",
+      "question": "栈和队列有什么区别？",
+      "category": "易混淆对比",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 61924.92160000074,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-11",
+      "question": "二叉排序树与平衡二叉树有什么区别？",
+      "category": "易混淆对比",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 65293.999699999404,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-12",
+      "question": "深度优先遍历和广度优先遍历有什么区别？",
+      "category": "易混淆对比",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 55818.22680000005,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-13",
+      "question": "逻辑结构表中树形结构对应什么关系？",
+      "category": "表格问题",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 58412.61890000169,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-14",
+      "question": "考频表中线性表的链式表示总考频是多少？",
+      "category": "表格问题",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构（考频-考点分布）.pdf",
+        "数据结构（考频-考点分布）.pdf"
+      ],
+      "latency_ms": 40903.0571000003,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-15",
+      "question": "考频表中图的基本概念选择题考频是多少？",
+      "category": "表格问题",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构（考频-考点分布）.pdf",
+        "数据结构（考频-考点分布）.pdf",
+        "数据结构（考频-考点分布）.pdf"
+      ],
+      "latency_ms": 143087.84519999972,
+      "faithful": null,
+      "tool_call_count": 4,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-16",
+      "question": "考频表中散列表的总考频是多少？",
+      "category": "表格问题",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构（考频-考点分布）.pdf"
+      ],
+      "latency_ms": 48402.513799999724,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-17",
+      "question": "本课程明年的具体考试日期是哪一天？",
+      "category": "无答案",
+      "retrieval_hit": null,
+      "citation_correct": null,
+      "no_answer_correct": true,
+      "actual_cited_files": [
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 172241.99609999958,
+      "faithful": null,
+      "tool_call_count": 4,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-18",
+      "question": "这份资料的作者明天几点开会？",
+      "category": "无答案",
+      "retrieval_hit": null,
+      "citation_correct": null,
+      "no_answer_correct": true,
+      "actual_cited_files": [
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 188686.57280000116,
+      "faithful": null,
+      "tool_call_count": 4,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-19",
+      "question": "本校数据结构课程明年的学费是多少？",
+      "category": "无答案",
+      "retrieval_hit": null,
+      "citation_correct": null,
+      "no_answer_correct": true,
+      "actual_cited_files": [
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 166164.74910000034,
+      "faithful": null,
+      "tool_call_count": 4,
+      "retry_count": 0
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "mode": "agent",
+  "rerank": false,
+  "summary": {
+    "total": 19,
+    "retrieval_hit_rate": 0.9375,
+    "citation_correct_rate": 1.0,
+    "no_answer_correct_rate": 1.0,
+    "average_latency_ms": 34419.982410526245,
+    "average_tool_call_count": 1.4736842105263157,
+    "average_retry_count": 0.0
+  },
+  "results": [
+    {
+      "id": "ds-01",
+      "question": "栈的基本特点是什么？",
+      "category": "精简解释",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 26761.98409999961,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 0.0,
+        "retrieval": 203.1448999996428,
+        "generation": 26523.249800000485,
+        "verification": 0.0,
+        "rewrite": 0.0,
+        "generation_retry": 0.0
+      }
+    },
+    {
+      "id": "ds-02",
+      "question": "队列遵循什么进出顺序？",
+      "category": "精简解释",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 28177.766099999644,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 13044.425399999454,
+        "retrieval": 309.4456999997419,
+        "generation": 14792.842299999393,
+        "verification": 0.0,
+        "rewrite": 0.0,
+        "generation_retry": 0.0
+      }
+    },
+    {
+      "id": "ds-03",
+      "question": "时间复杂度是什么？",
+      "category": "精简解释",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 15473.107699999673,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 0.0,
+        "retrieval": 290.9214000001157,
+        "generation": 15150.808700000198,
+        "verification": 0.0,
+        "rewrite": 0.0,
+        "generation_retry": 0.0
+      }
+    },
+    {
+      "id": "ds-04",
+      "question": "二叉树的前序遍历顺序是什么？",
+      "category": "精简解释",
+      "retrieval_hit": false,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 18199.693399999887,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 0.0,
+        "retrieval": 313.73960000018997,
+        "generation": 17855.397299999822,
+        "verification": 0.0,
+        "rewrite": 0.0,
+        "generation_retry": 0.0
+      }
+    },
+    {
+      "id": "ds-05",
+      "question": "时间和空间复杂度总考频是多少？",
+      "category": "考频结合",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构（考频-考点分布）.pdf",
+        "数据结构（考频-考点分布）.pdf"
+      ],
+      "latency_ms": 23215.182199999617,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 0.0,
+        "retrieval": 303.1645999999455,
+        "generation": 22880.849000000126,
+        "verification": 0.0,
+        "rewrite": 0.0,
+        "generation_retry": 0.0
+      }
+    },
+    {
+      "id": "ds-06",
+      "question": "二叉树的遍历总考频是多少？",
+      "category": "考频结合",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构（考频-考点分布）.pdf",
+        "数据结构（考频-考点分布）.pdf"
+      ],
+      "latency_ms": 17763.49670000036,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 0.0,
+        "retrieval": 311.05719999959547,
+        "generation": 17416.092399999798,
+        "verification": 0.0,
+        "rewrite": 0.0,
+        "generation_retry": 0.0
+      }
+    },
+    {
+      "id": "ds-07",
+      "question": "哈夫曼树与哈夫曼编码考了多少次？",
+      "category": "考频结合",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构（考频-考点分布）.pdf",
+        "数据结构（考频-考点分布）.pdf"
+      ],
+      "latency_ms": 33817.052300000796,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 0.0,
+        "retrieval": 321.9884000000093,
+        "generation": 33460.448999999244,
+        "verification": 0.0,
+        "rewrite": 0.0,
+        "generation_retry": 0.0
+      }
+    },
+    {
+      "id": "ds-08",
+      "question": "拓扑排序的总考频是多少？",
+      "category": "考频结合",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构（考频-考点分布）.pdf",
+        "数据结构（考频-考点分布）.pdf"
+      ],
+      "latency_ms": 21916.633300000285,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 0.0,
+        "retrieval": 288.59600000032515,
+        "generation": 21596.70180000012,
+        "verification": 0.0,
+        "rewrite": 0.0,
+        "generation_retry": 0.0
+      }
+    },
+    {
+      "id": "ds-09",
+      "question": "顺序表和链表的存储方式有什么区别？",
+      "category": "易混淆对比",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 47281.02300000046,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 16879.71639999978,
+        "retrieval": 297.8838999997606,
+        "generation": 30072.12200000049,
+        "verification": 0.0,
+        "rewrite": 0.0,
+        "generation_retry": 0.0
+      }
+    },
+    {
+      "id": "ds-10",
+      "question": "栈和队列有什么区别？",
+      "category": "易混淆对比",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 39816.786200000024,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 7927.236099999391,
+        "retrieval": 306.4404000006107,
+        "generation": 31551.68649999996,
+        "verification": 0.0,
+        "rewrite": 0.0,
+        "generation_retry": 0.0
+      }
+    },
+    {
+      "id": "ds-11",
+      "question": "二叉排序树与平衡二叉树有什么区别？",
+      "category": "易混淆对比",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 45657.848799999556,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 9975.972500000353,
+        "retrieval": 301.0297000000719,
+        "generation": 35350.41439999986,
+        "verification": 0.0,
+        "rewrite": 0.0,
+        "generation_retry": 0.0
+      }
+    },
+    {
+      "id": "ds-12",
+      "question": "深度优先遍历和广度优先遍历有什么区别？",
+      "category": "易混淆对比",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 81833.16680000006,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 47108.56799999965,
+        "retrieval": 317.61379999989003,
+        "generation": 34375.246999999945,
+        "verification": 0.0,
+        "rewrite": 0.0,
+        "generation_retry": 0.0
+      }
+    },
+    {
+      "id": "ds-13",
+      "question": "逻辑结构表中树形结构对应什么关系？",
+      "category": "表格问题",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 26909.47629999937,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 12509.319900000264,
+        "retrieval": 335.68000000013853,
+        "generation": 14033.18020000006,
+        "verification": 0.0,
+        "rewrite": 0.0,
+        "generation_retry": 0.0
+      }
+    },
+    {
+      "id": "ds-14",
+      "question": "考频表中线性表的链式表示总考频是多少？",
+      "category": "表格问题",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构（考频-考点分布）.pdf",
+        "数据结构（考频-考点分布）.pdf"
+      ],
+      "latency_ms": 14424.517999999807,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 0.0,
+        "retrieval": 289.2062999999325,
+        "generation": 14104.233699999895,
+        "verification": 0.0,
+        "rewrite": 0.0,
+        "generation_retry": 0.0
+      }
+    },
+    {
+      "id": "ds-15",
+      "question": "考频表中图的基本概念选择题考频是多少？",
+      "category": "表格问题",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构（考频-考点分布）.pdf",
+        "数据结构（考频-考点分布）.pdf"
+      ],
+      "latency_ms": 15123.44419999954,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 0.0,
+        "retrieval": 323.31079999949,
+        "generation": 14768.795199999659,
+        "verification": 0.0,
+        "rewrite": 0.0,
+        "generation_retry": 0.0
+      }
+    },
+    {
+      "id": "ds-16",
+      "question": "考频表中散列表的总考频是多少？",
+      "category": "表格问题",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构（考频-考点分布）.pdf"
+      ],
+      "latency_ms": 22121.630900000127,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 0.0,
+        "retrieval": 325.6516000001284,
+        "generation": 21764.776500000153,
+        "verification": 0.0,
+        "rewrite": 0.0,
+        "generation_retry": 0.0
+      }
+    },
+    {
+      "id": "ds-17",
+      "question": "本课程明年的具体考试日期是哪一天？",
+      "category": "无答案",
+      "retrieval_hit": null,
+      "citation_correct": null,
+      "no_answer_correct": true,
+      "actual_cited_files": [],
+      "latency_ms": 55704.954499999985,
+      "faithful": null,
+      "tool_call_count": 4,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 9545.963500000653,
+        "retrieval": 1090.277199998127,
+        "generation": 31701.61089999965,
+        "verification": 0.0,
+        "rewrite": 13333.810999999514,
+        "generation_retry": 0.0
+      }
+    },
+    {
+      "id": "ds-18",
+      "question": "这份资料的作者明天几点开会？",
+      "category": "无答案",
+      "retrieval_hit": null,
+      "citation_correct": null,
+      "no_answer_correct": true,
+      "actual_cited_files": [],
+      "latency_ms": 66950.66099999985,
+      "faithful": null,
+      "tool_call_count": 4,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 18450.640199999725,
+        "retrieval": 1091.8773999992482,
+        "generation": 27264.29629999984,
+        "verification": 0.0,
+        "rewrite": 20111.774500000138,
+        "generation_retry": 0.0
+      }
+    },
+    {
+      "id": "ds-19",
+      "question": "本校数据结构课程明年的学费是多少？",
+      "category": "无答案",
+      "retrieval_hit": null,
+      "citation_correct": null,
+      "no_answer_correct": true,
+      "actual_cited_files": [],
+      "latency_ms": 52831.24029999999,
+      "faithful": null,
+      "tool_call_count": 4,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 7006.169900000714,
+        "retrieval": 1069.464500002141,
+        "generation": 23824.528199999804,
+        "verification": 0.0,
+        "rewrite": 20898.755100000017,
+        "generation_retry": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "mode": "agent",
+  "rerank": false,
+  "summary": {
+    "total": 2,
+    "retrieval_hit_rate": 1.0,
+    "citation_correct_rate": 1.0,
+    "no_answer_correct_rate": null,
+    "average_latency_ms": 41621.817699999156,
+    "average_tool_call_count": 1.0,
+    "average_retry_count": 0.0
+  },
+  "results": [
+    {
+      "id": "ds-01",
+      "question": "栈的基本特点是什么？",
+      "category": "精简解释",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 35920.25469999862,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0
+    },
+    {
+      "id": "ds-02",
+      "question": "队列遵循什么进出顺序？",
+      "category": "精简解释",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 47323.38069999969,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "mode": "agent",
+  "rerank": false,
+  "summary": {
+    "total": 1,
+    "retrieval_hit_rate": 1.0,
+    "citation_correct_rate": 1.0,
+    "no_answer_correct_rate": null,
+    "average_latency_ms": 44890.623100000084,
+    "average_tool_call_count": 1.0,
+    "average_retry_count": 0.0
+  },
+  "results": [
+    {
+      "id": "ds-01",
+      "question": "栈的基本特点是什么？",
+      "category": "精简解释",
+      "retrieval_hit": true,
+      "citation_correct": true,
+      "no_answer_correct": null,
+      "actual_cited_files": [
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf",
+        "数据结构知识点.pdf"
+      ],
+      "latency_ms": 44890.623100000084,
+      "faithful": null,
+      "tool_call_count": 1,
+      "retry_count": 0,
+      "stage_latency_ms": {
+        "planning": 0.0,
+        "retrieval": 340.1179000029515,
+        "generation": 44516.261299999314,
+        "verification": 0.0,
+        "rewrite": 0.0,
+        "generation_retry": 0.0
+      }
+    }
+  ]
+}

@@ -10,3 +10,6 @@ data/uploads/
 data/*.db
 data/*.sqlite
 data/vector_index/
+# 个人学习与面试记录，不进公开仓库
+制作项目的经历/
+docs/learning/
